@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Common Ground | Product Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- TOP HEADER -->
+  <header class="bg-[#3b302b] text-white">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+
+      <a href="index.html" class="text-2xl font-bold tracking-wider">
+        COMMON GROUND
+      </a>
+
+      <div class="flex-1 max-w-xl">
+        <input type="search"
+          placeholder="Search for products, brands and more..."
+          class="w-full rounded-md px-4 py-3 text-gray-800 outline-none">
+      </div>
+
+      <nav class="flex items-center gap-6 text-sm">
+        <a href="login.html" class="hover:text-[#d8b89a]">Login</a>
+        <a href="cart.html" class="hover:text-[#d8b89a]">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CATEGORY NAVIGATION -->
+  <nav class="bg-[#eee5dc] shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex flex-wrap gap-8 text-sm font-medium">
+      <a href="garments.html" class="hover:text-[#9b684c]">Men</a>
+      <a href="garments.html" class="hover:text-[#9b684c]">Women</a>
+      <a href="garments.html" class="hover:text-[#9b684c]">Shirts</a>
+      <a href="home-decor.html" class="hover:text-[#9b684c]">Home Decor</a>
+      <a href="gifts.html" class="hover:text-[#9b684c]">Gifts</a>
+      <a href="stationery.html" class="hover:text-[#9b684c]">Stationery</a>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="max-w-7xl mx-auto px-6 py-5 text-sm text-gray-500">
+    <a href="index.html" class="hover:text-[#9b684c]">Home</a>
+    <span class="mx-2">›</span>
+    <a href="garments.html" class="hover:text-[#9b684c]">Garments</a>
+    <span class="mx-2">›</span>
+    <span class="text-gray-800">Men's Formal Shirt</span>
+  </div>
+
+  <!-- PRODUCT SECTION -->
+  <main class="max-w-7xl mx-auto px-6 pb-12">
+
+    <div class="bg-white rounded-lg shadow-sm p-5 grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- THUMBNAILS -->
+      <div class="lg:col-span-1 flex lg:flex-col gap-3 overflow-x-auto">
+        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=150"
+          class="w-20 h-24 object-cover border-2 border-[#9b684c] rounded cursor-pointer">
+
+        <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=150"
+          class="w-20 h-24 object-cover border rounded cursor-pointer">
+
+        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=150"
+          class="w-20 h-24 object-cover border rounded cursor-pointer">
+
+        <img src="https://images.unsplash.com/photo-1607345366928-199ea26cfe3e?w=150"
+          class="w-20 h-24 object-cover border rounded cursor-pointer">
+      </div>
+
+      <!-- MAIN PRODUCT IMAGE -->
+      <div class="lg:col-span-5">
+        <div class="bg-[#f5f3f0] rounded-lg overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=1000"
+            alt="Men's white formal shirt"
+            class="w-full h-[580px] object-cover">
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 mt-5">
+          <a href="cart.html"
+            class="text-center border-2 border-[#9b684c] text-[#9b684c] font-semibold py-3 rounded-full hover:bg-[#f5eee8]">
+            Add to Cart
+          </a>
+
+          <a href="checkout.html"
+            class="text-center bg-[#9b684c] text-white font-semibold py-3 rounded-full hover:bg-[#79503c]">
+            Buy Now
+          </a>
+        </div>
+      </div>
+
+      <!-- PRODUCT INFORMATION -->
+      <div class="lg:col-span-4">
+
+        <p class="text-sm text-[#9b684c] font-semibold mb-2">
+          COMMON GROUND COLLECTION
+        </p>
+
+        <h1 class="text-2xl font-semibold leading-snug">
+          Men's Solid Cotton Formal Shirt | Full Sleeve | Regular Fit
+        </h1>
+
+        <p class="text-sm text-gray-500 mt-2">
+          Classic collection · Premium everyday wear
+        </p>
+
+        <div class="flex items-center gap-3 mt-4">
+          <span class="bg-green-700 text-white text-sm px-2 py-1 rounded">4.2 ★</span>
+          <span class="text-blue-600 text-sm">1,250 ratings</span>
+        </div>
+
+        <hr class="my-5">
+
+        <div class="flex items-center gap-3">
+          <span class="text-red-600 text-xl">-55%</span>
+          <span class="text-3xl font-semibold">₹549</span>
+        </div>
+
+        <p class="text-gray-400 line-through text-sm mt-1">M.R.P. ₹1,199</p>
+
+        <p class="text-green-700 text-sm font-semibold mt-2">
+          Inclusive of all taxes
+        </p>
+
+        <div class="bg-[#f8f5f1] p-4 rounded-lg mt-6">
+          <h3 class="font-semibold mb-3">Select Colour</h3>
+
+          <div class="flex gap-3">
+            <button class="w-9 h-9 rounded-full bg-white border-2 border-[#9b684c]"></button>
+            <button class="w-9 h-9 rounded-full bg-black border"></button>
+            <button class="w-9 h-9 rounded-full bg-blue-900 border"></button>
+            <button class="w-9 h-9 rounded-full bg-gray-400 border"></button>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <h3 class="font-semibold mb-3">Select Size</h3>
+
+          <div class="flex flex-wrap gap-3">
+            <button class="border rounded px-5 py-2 hover:border-[#9b684c]">S</button>
+            <button class="border rounded px-5 py-2 hover:border-[#9b684c]">M</button>
+            <button class="border rounded px-5 py-2 hover:border-[#9b684c]">L</button>
+            <button class="border rounded px-5 py-2 hover:border-[#9b684c]">XL</button>
+            <button class="border rounded px-5 py-2 hover:border-[#9b684c]">XXL</button>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <h3 class="font-semibold mb-3">Product Details</h3>
+
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li>• Fabric: Premium Cotton</li>
+            <li>• Fit: Regular Fit</li>
+            <li>• Sleeve: Full Sleeve</li>
+            <li>• Pattern: Solid</li>
+            <li>• Occasion: Casual / Formal</li>
+            <li>• Care: Machine Wash</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- PURCHASE / DELIVERY CARD -->
+      <aside class="lg:col-span-2 border rounded-lg p-4 h-fit">
+
+        <p class="text-2xl font-semibold">₹549.00</p>
+
+        <p class="text-green-700 text-sm font-semibold mt-4">
+          In Stock
+        </p>
+
+        <p class="text-sm text-gray-600 mt-3">
+          FREE delivery on eligible orders.
+        </p>
+
+        <div class="mt-5">
+          <label class="text-sm font-medium">Quantity</label>
+          <select class="w-full border rounded-lg p-2 mt-2 bg-white">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+        </div>
+
+        <a href="cart.html"
+          class="block text-center bg-[#e8d1b9] hover:bg-[#d8b89a] py-3 rounded-full mt-5 text-sm font-semibold">
+          Add to Cart
+        </a>
+
+        <a href="checkout.html"
+          class="block text-center bg-[#9b684c] hover:bg-[#79503c] text-white py-3 rounded-full mt-3 text-sm font-semibold">
+          Buy Now
+        </a>
+
+        <div class="border-t mt-5 pt-4 text-sm text-gray-600 space-y-3">
+          <p>✓ Secure transaction</p>
+          <p>✓ Easy returns</p>
+          <p>✓ Quality assured</p>
+        </div>
+
+      </aside>
+
+    </div>
+
+    <!-- PRODUCT DESCRIPTION -->
+    <section class="bg-white rounded-lg shadow-sm p-6 mt-7">
+      <h2 class="text-xl font-semibold mb-4">Product Description</h2>
+
+      <p class="text-gray-600 leading-7">
+        Upgrade your wardrobe with this premium cotton formal shirt.
+        Designed for everyday comfort and a clean, timeless appearance,
+        it is suitable for office wear, casual outings and special occasions.
+      </p>
+    </section>
+
+    <!-- RELATED PRODUCTS -->
+    <section class="mt-10">
+      <h2 class="text-2xl font-semibold mb-6">You May Also Like</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+        <a href="product.html" class="bg-white rounded-lg p-3 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=500"
+            class="w-full h-64 object-cover rounded">
+          <h3 class="font-medium mt-3">Classic Casual Shirt</h3>
+          <p class="font-semibold mt-1">₹699</p>
+        </a>
+
+        <a href="product.html" class="bg-white rounded-lg p-3 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500"
+            class="w-full h-64 object-cover rounded">
+          <h3 class="font-medium mt-3">Premium White Shirt</h3>
+          <p class="font-semibold mt-1">₹599</p>
+        </a>
+
+        <a href="product.html" class="bg-white rounded-lg p-3 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1607345366928-199ea26cfe3e?w=500"
+            class="w-full h-64 object-cover rounded">
+          <h3 class="font-medium mt-3">Men's Casual Shirt</h3>
+          <p class="font-semibold mt-1">₹749</p>
+        </a>
+
+        <a href="product.html" class="bg-white rounded-lg p-3 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=500"
+            class="w-full h-64 object-cover rounded">
+          <h3 class="font-medium mt-3">Regular Fit Shirt</h3>
+          <p class="font-semibold mt-1">₹549</p>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#3b302b] text-white text-center py-8 mt-12">
+    <h2 class="text-xl font-semibold tracking-wider">COMMON GROUND</h2>
+    <p class="text-sm text-gray-300 mt-2">
+      Everyday essentials. Thoughtfully selected.
+    </p>
+    <p class="text-xs text-gray-400 mt-4">
+      © 2026 Common Ground. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
